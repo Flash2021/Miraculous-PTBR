@@ -201,7 +201,7 @@ TXT_DIALOG_M_EP1_1010_T03	Ela usa eles para criar um raio sonoro que aumenta o p
 # lote 2
 TXT_DIALOG_M_EP1_1010_T04	Não gostei disso... mas você tem razão!
 TXT_DIALOG_M_EP1_1010_T05	A minha audição felina está detectando cinco emissores diferentes.
-TXT_DIALOG_M_EP1_1010_T06	Então são cinco alto-falantes para achar e neutralizar. Vamos lá!
+TXT_DIALOG_M_EP1_1010_T06	Então são cinco alto-falantes para achar e destruir. Vamos lá!
 TXT_QUEST_MAIN_EP1_HUB01_TITLE	UMA ESFERA ESTRANHA
 TXT_QUEST_MAIN_EP1_HUB01_DSC	Você achou uma esfera estranha quando ia enfrentar o Sr. Pombo. Vá pedir a opinião do Mestre Fu.
 TXT_QUEST_MAIN_EP1_HUB01_STEP01	Vá falar com o Mestre Fu
@@ -369,7 +369,7 @@ TXT_DIALOG_M_EP2_2005_T03	Ele deu uma multa para o meu pai, dizendo que eu tinha
 TXT_DIALOG_M_EP2_2005_T04	Ele e mais algumas pessoas, na loja dos meus pais, imagina só!
 TXT_DIALOG_M_EP2_2005_T05	Mas... você ficou na aula o dia todo e depois... a gente foi ao show do Jagged Stone! Como isso é possível?
 TXT_DIALOG_M_EP2_2005_T06	Pois é, né? Essa história está me deixando zonza. Não tem pé nem cabeça.
-TXT_DIALOG_M_EP2_2005_T07	Uau, que coisa mais esquisita. Mas não esquenta, deve ser só uma brincadeira sem graça.
+TXT_DIALOG_M_EP2_2005_T07	Uau, que coisa mais esquisita. Mas não esquenta, deve ser só uma brincadeira idiota.
 TXT_DIALOG_M_EP2_2005_T08	Alguma coisa me diz que logo a gente vai descobrir quem está por trás disso.
 TXT_DIALOG_M_EP2_2005_T09	Tomara. Enquanto isso, é melhor eu encontrar as pessoas que foram prejudicadas e pedir desculpas para elas!
 TXT_DIALOG_M_EP2_2006_T01	Muito bem, Marinette! Você encontrou todo mundo que tinha reclamado com o pai da Sabrina!
@@ -455,7 +455,7 @@ TXT_DIALOG_M_EP3_3008_T03	Precisava mesmo tirar foto do Max? Ele não está nada
 TXT_DIALOG_M_EP3_3008_T04	Ah, isso? É para o meu diário, não é nada.
 TXT_DIALOG_M_EP3_3008_T05	Você falou com o Max? Como ele está?
 TXT_DIALOG_M_EP3_3008_T06	Não é da minha conta, mas parece que a padeirinha e a turma dela detonaram o último jogo dele, ou algo assim. Eca!
-TXT_DIALOG_M_EP3_3008_T07	Coitado do Max. A gente acha que conhece as pessoas e aí... Bom, pelo menos agora ele viu que eles são uns fracassados.
+TXT_DIALOG_M_EP3_3008_T07	Coitado do Max. A gente acha que conhece as pessoas e aí... Bom, pelo menos agora ele viu que eles não valem nada.
 TXT_DIALOG_M_EP3_3008_T08	Tudo bem. Vou conversar com o Max para esclarecer isso.
 TXT_DIALOG_M_EP3_3009_T01	Max, força. O que aconteceu para você ficar desse jeito?
 TXT_DIALOG_M_EP3_3009_T02	Adrien, obrigado por ter vindo. Eu sei que você é muito ocupado, tipo 92,8% do tempo.
@@ -541,7 +541,7 @@ TXT_QUEST_MAIN_EP2_HUB03_STEP01	Encontre os clientes da padaria (0/3)
 TXT_QUEST_MAIN_EP2_HUB03_STEP02	Encontre os clientes da padaria (1/3)
 TXT_QUEST_MAIN_EP2_HUB03_STEP03	Encontre os clientes da padaria (2/3)
 TXT_QUEST_MAIN_EP2_HUB03_TITLE	CONTENDO OS ESTRAGOS
-TXT_QUEST_MAIN_EP2_HUB03_DSC	Descobrir o verdadeiro culpado por essa brincadeira absurda pode esperar. Primeiro, é preciso encontrar todos os clientes que cruzaram com a Marinette falsa e pedir desculpas pelo que eles passaram.
+TXT_QUEST_MAIN_EP2_HUB03_DSC	Descobrir o verdadeiro culpado por essa brincadeira idiota pode esperar. Primeiro, é preciso encontrar todos os clientes que cruzaram com a Marinette falsa e pedir desculpas pelo que eles passaram.
 TXT_QUEST_MAIN_EP2_HUB02_STEP01	Conte para a Alya o que aconteceu
 TXT_QUEST_MAIN_EP3_HUB01_TITLE	HORA DO JOGO!
 TXT_QUEST_MAIN_EP3_HUB01_DSC	O Luka parece muito animado para levar você até a barcaça dele. Pelo jeito, o Max já está lá para mostrar para a turma o novo videogame dele!
@@ -968,7 +968,7 @@ TXT_DIALOG_CUTSCENE_30_08	Chloé. Acho que te devo a verdade. Fui eu que arranje
 TXT_DIALOG_CUTSCENE_30_04	Rá! Que vergonha. Bom, então não tenho nada para te agradecer. Se eu fosse o Hawk Moth, já teria te DEMITIDO!
 TXT_DIALOG_CUTSCENE_30_09	Pode ter certeza de que eu também não queria que as coisas acontecessem desse jeito, Chloé.
 TXT_DIALOG_CUTSCENE_30_05	Ah, tá! Ser super-herói é superestimado, de qualquer jeito. Eu não tenho tempo para isso!
-TXT_DIALOG_CUTSCENE_30_10_PART1	Eu não concordo, Chloé. A Ladybug te trata como um peão qualquer e não percebe que você é uma verdadeira rainha.
+TXT_DIALOG_CUTSCENE_30_10_PART1	Eu não concordo, Chloé. A Ladybug te trata como um peão sem valor e não percebe que você é uma verdadeira rainha.
 TXT_DIALOG_CUTSCENE_30_10_PART2	Nunca pare de buscar o seu caminho!
 TXT_DIALOG_CUTSCENE_30_06	Talvez.
 TXT_DIALOG_CUTSCENE_30_07	Não. Ridículo. Totalmente ridículo!
@@ -1231,7 +1231,7 @@ TXT_DIALOG_BARK_CN_231	E aí, minha Lady? Está se sentindo uma lutadora de rua 
 TXT_DIALOG_BARK_CN_232	Você chama isso de esquadrão de elite, Gamer? Fala sério. Eu conheço avós que batem mais forte que isso!
 TXT_DIALOG_BARK_CN_233	Deixa comigo, minha Lady. Os gatos são os mais inteligentes do reino animal!
 # lote 9 — barks CN 234-305, Clonika, Gamer, HM, LB 001-049
-TXT_DIALOG_BARK_CN_234	O último a chegar é um gato molhado!
+TXT_DIALOG_BARK_CN_234	O último a chegar é um perdedor!
 TXT_DIALOG_BARK_CN_235	Eu sou o gato mais rápido do mundo!
 TXT_DIALOG_BARK_CN_236	Estamos prontos para a última prova, Gamer. Manda tudo o que você tem!
 TXT_DIALOG_BARK_CN_237	O meu instinto felino não funciona com elas... Não consigo achar a Clonika de verdade!
@@ -2031,7 +2031,7 @@ TXT_DIALOG_M_EP3_3014_T01	Nos encontramos de novo, Gamer. Eu me recuso a deixar 
 TXT_DIALOG_M_EP3_3014_T02	Vou te dar a chance de transformar Paris no seu tabuleiro, onde você vai reinar como mestre absoluto do jogo.
 TXT_DIALOG_M_EP3_3014_T03	O objetivo do jogo é me trazer os Miraculous da Ladybug e do Cat Noir!
 TXT_DIALOG_M_EP3_3014_T04	Hora de passar de nível, Hawk Moth! Eu aceito o desafio 100%!
-TXT_DIALOG_M_EP3_3015_T01	Que experiência você fez a gente viver, Max.
+TXT_DIALOG_M_EP3_3015_T01	Caramba, que aventura dos infernos você fez a gente viver, Max.
 TXT_DIALOG_M_EP3_3015_T02	Por um momento, achei que a Ladybug e eu íamos ficar presos para sempre nesse mundo virtual!
 TXT_DIALOG_M_EP3_3015_T03	Bom, eu não ia reclamar...
 TXT_DIALOG_M_EP3_3015_T04	Argh...
@@ -2088,7 +2088,7 @@ TXT_DIALOG_M_EP6_6009_T07	Se eu fosse o Hawk Moth, já teria te DEMITIDO!
 TXT_DIALOG_M_EP6_6009_T08	Eu te garanto que não queria que as coisas acontecessem desse jeito, Chloé.
 TXT_DIALOG_M_EP6_6009_T09	Ah, tá! Ser super-heroína é superestimado, de qualquer jeito. Não tenho tempo para isso!
 TXT_DIALOG_M_EP6_6009_T10	Eu não concordo, Chloé.
-TXT_DIALOG_M_EP6_6009_T11	A Ladybug te trata como um peão qualquer e não percebe que você é uma verdadeira rainha.
+TXT_DIALOG_M_EP6_6009_T11	A Ladybug te trata como um peão sem valor e não percebe que você é uma verdadeira rainha.
 TXT_DIALOG_M_EP6_6009_T12	Nunca pare de buscar o seu caminho!
 TXT_DIALOG_M_EP6_6009_T13	Hum... talvez.
 TXT_DIALOG_M_EP6_6009_T14	Não. Ridículo. Totalmente ridículo!
@@ -2351,7 +2351,7 @@ TXT_DIALOG_M_EP4_4103_T05	Nenhum de nós! É uma armação!
 TXT_DIALOG_M_EP4_4103_T06	Isso não é do seu feitio. Eu sei bem disso.
 # lote 15 — amizades ep4-7
 TXT_DIALOG_M_EP4_4103_T07	Não! Mas não se preocupe comigo, Marinette. Eu estou preocupado é com o Max.
-TXT_DIALOG_M_EP4_4103_T08	Nem imagino como ele deve estar, achando que os amigos criticaram o jogo dele.
+TXT_DIALOG_M_EP4_4103_T08	Nem imagino como ele deve estar arrasado depois de ver os amigos detonando o jogo dele na frente dele.
 TXT_DIALOG_M_EP4_4103_T09	Você tem razão, Luka. É muito difícil ser julgado pelo próprio trabalho, ainda mais quando é um trabalho criativo.
 TXT_DIALOG_M_EP4_4103_T10	Mais um motivo para descobrir quem fez isso e arrancar a verdade dessa pessoa!
 TXT_DIALOG_M_EP4_4103_T11	Adoro essa sua determinação inabalável, Marinette. Te deixa tão... fofa.
@@ -2791,7 +2791,7 @@ TXT_DIALOG_M_EP4_4101_T05	Nem me fale. Coitado do Max...
 TXT_DIALOG_M_EP4_4101_T06	O que fazer com o Max?
 TXT_DIALOG_M_EP4_4101_T07	Você esquenta demais a cabeça.
 TXT_DIALOG_M_EP4_4101_T08	Vou falar com ele.
-TXT_DIALOG_M_EP4_4101_T09	Não se preocupe, Alya! Isso passa!
+TXT_DIALOG_M_EP4_4101_T09	Para de surtar, Alya! Tenho certeza de que o Max vai ficar bem!
 TXT_DIALOG_M_EP4_4101_T10	Hmm, eu não teria tanta certeza.
 TXT_DIALOG_M_EP4_4101_T11	Você não acha que a gente devia esclarecer o que aconteceu?
 TXT_DIALOG_M_EP4_4101_T12	Isso explicaria muita coisa para todo mundo, não só para o Max!

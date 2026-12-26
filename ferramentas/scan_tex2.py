@@ -1,7 +1,7 @@
 # exporta miniaturas de todas as texturas "de cor" (sem normal/rmo/vfx/personagem) e monta folhas
 import UnityPy,os,re,collections
 from PIL import Image,ImageDraw
-B=r"."
+import os; B=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 G=r"C:\Program Files (x86)\Steam\steamapps\common\Miraculous\MiraculousRiseOfTheSphinx_Data\StreamingAssets\aa\StandaloneWindows64"
 ruim=re.compile(r"_(nor|rmo|ao|n|mask|msk|rm|mro|normal|em|emi|emissive|height|h|rough|metal|op|opacity|spec|ms)$|^tex_chr_|vfx|^Font|lightmap|reflection|^ph_",re.I)
 porb=collections.defaultdict(list); vis=set()

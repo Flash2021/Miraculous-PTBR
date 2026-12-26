@@ -51,12 +51,13 @@ Encontrou um erro? Abra uma *issue* dizendo onde aparece e como está.
 
 ## Como gerar a tradução a partir do código
 
-Requer Python 3.12 com UnityPy, fontTools, Pillow, numpy e opencv-python, e o jogo instalado com os arquivos originais (cópias em `backup/`: `resources.assets` e, em `backup/bundles/`, os pacotes das imagens).
+Requer Python 3.12 com UnityPy, fontTools, Pillow, numpy e opencv-python, e o jogo instalado **sem** a tradução. Execute na pasta do repositório.
 
-1. `python ferramentas/build.py saida/resources.assets` — grava `traducao/pt.tsv` (em `texto/pt.tsv`) no banco de textos, nos espaços do inglês.
-2. Imagens: cada `*_tex.py` gera um PNG a partir do original (as fontes usadas — Anton, Lilita One, Bebas Neue, Montserrat, Bungee, Creepster, Lobster Two, URW Classico — não estão incluídas: ponha-as em `fontes/` ou `analise/`). Ou use direto as de `imagens/pt/`.
-3. `python ferramentas/injeta_tex.py <pacote> <textura> <png>` — grava a imagem no pacote (mesmo formato), em `saida/`.
-4. `python ferramentas/monta_instalador.py` e compile `instalador/Miraculous_PTBR.iss` no Inno Setup 6; `ferramentas/testa.sh` testa instalar, reinstalar e desinstalar numa cópia do jogo.
+0. `python ferramentas/copia_originais.py "<pasta do jogo>"` — copia para `backup/` o `resources.assets` e, em `backup/bundles/`, os 6 pacotes das imagens, conferindo o SHA-1 de cada um com o guardado em `instalador/Miraculous_PTBR.iss`.
+1. `mkdir -p texto saida && cp traducao/pt.tsv texto/pt.tsv` e `python ferramentas/build.py saida/resources.assets` — grava a tradução no banco de textos, nos espaços do inglês.
+2. `python ferramentas/imagens.py` — grava as 6 imagens de `imagens/pt/` nos pacotes (mesmo formato e mips), em `saida/`. Para refazer uma imagem do zero, cada `*_tex.py` gera o PNG a partir do original (as fontes usadas — Anton, Lilita One, Bebas Neue, Montserrat, Bungee, Creepster, Lobster Two, URW Classico — não estão incluídas: ponha-as em `fontes/` ou `analise/`).
+3. `python ferramentas/monta_instalador.py` — copia `saida/` para `instalador/arquivos/` e atualiza os SHA-1 no `.iss`.
+4. Compile `instalador/Miraculous_PTBR.iss` no Inno Setup 6 (`/DTeste` gera `teste.exe`; `ferramentas/testa.sh` testa instalar, reinstalar e desinstalar numa cópia do jogo em `teste/jogo`).
 
 Para voltar ao original, desinstale ou use "Verificar integridade dos arquivos" na Steam.
 

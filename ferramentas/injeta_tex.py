@@ -3,7 +3,7 @@
 # mantendo formato e número de mips, salva em saida/.
 import UnityPy, os, sys, shutil, hashlib
 from PIL import Image
-B = r"."
+B = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 G = r"C:\Program Files (x86)\Steam\steamapps\common\Miraculous\MiraculousRiseOfTheSphinx_Data\StreamingAssets\aa\StandaloneWindows64"
 bn, tn, png = sys.argv[1:4]
 bk = os.path.join(B, 'backup', 'bundles', bn)

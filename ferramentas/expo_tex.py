@@ -1,6 +1,6 @@
 # expo_tex.py nome... -> analise/tex2/<nome>.png (tamanho real)
 import UnityPy,os,sys
-B=r"."
+import os; B=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 G=r"C:\Program Files (x86)\Steam\steamapps\common\Miraculous\MiraculousRiseOfTheSphinx_Data\StreamingAssets\aa\StandaloneWindows64"
 qs=set(sys.argv[1:]); feito=set()
 for l in open(os.path.join(B,'analise','scan_tex.txt'),encoding='utf-8'):

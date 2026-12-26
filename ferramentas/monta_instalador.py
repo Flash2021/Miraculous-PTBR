@@ -1,5 +1,6 @@
 # gera instalador/Miraculous_PTBR.iss (modelo White Day) e LEIAME; copia saida/ para instalador/arquivos
-import hashlib,shutil,re,uuid
+import hashlib,shutil,re,uuid,os,sys
+os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 h=lambda p:hashlib.sha1(open(p,"rb").read()).hexdigest()
 AA="MiraculousRiseOfTheSphinx_Data\\\\StreamingAssets\\\\aa\\\\StandaloneWindows64\\\\"
 BUNS=[("NOTICIA","heavyassets_assets_tex_item_phonenews_00_00.tga.bundle"),      # manchete do celular
@@ -10,7 +11,17 @@ BUNS=[("NOTICIA","heavyassets_assets_tex_item_phonenews_00_00.tga.bundle"),     
       ("GAMEOVER","heavyassets_assets_tex_vfx_cs_sq16_gameover.png.bundle")]      # "fim de jogo" (Gamer)
 N=[("TEXTOS","resources.assets","MiraculousRiseOfTheSphinx_Data\\\\","backup/resources.assets")]+[(k,b,AA,"backup/bundles/"+b) for k,b in BUNS]
 OUT=[k for k,*_ in N[1:]]
+os.makedirs("instalador/arquivos",exist_ok=True)
 for _,n,_,_ in N: shutil.copyfile("saida/"+n,"instalador/arquivos/"+n)
+# padrão: o .iss já existe -> só atualiza os SHA-1 (original e traduzido) de cada arquivo; --refazer-iss gera tudo do modelo
+if os.path.exists("instalador/Miraculous_PTBR.iss") and "--refazer-iss" not in sys.argv:
+    q=open("instalador/Miraculous_PTBR.iss",encoding="utf-8-sig").read()
+    for k,n,_,b in N:
+        q,c1=re.subn(rf"(\n  {k}_SHA = ')[0-9a-f]{{40}}(';)",lambda m:m.group(1)+h(b)+m.group(2),q)
+        q,c2=re.subn(rf"(\n  {k}_SHA_PT = ')[0-9a-f]{{40}}(';)",lambda m:m.group(1)+h("saida/"+n)+m.group(2),q)
+        assert c1==c2==1,(k,c1,c2)
+    open("instalador/Miraculous_PTBR.iss","w",encoding="utf-8-sig",newline="").write(q)
+    print("instalador/arquivos e SHA-1 do .iss atualizados ("+str(len(N))+" arquivos)"); raise SystemExit
 s=open('../WhiteDay_PTBR/instalador/WhiteDay_PTBR.iss',encoding='utf-8-sig').read()
 def t(a,b):
     global s

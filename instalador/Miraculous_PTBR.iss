@@ -80,7 +80,7 @@ const
 
   TEXTOS = 'MiraculousRiseOfTheSphinx_Data\resources.assets';
   TEXTOS_SHA = 'a283364b332e6ac25950edf78faed1f268cae924';
-  TEXTOS_SHA_PT = 'cb7f008d877b8c10fb1c82382631d1535f4b3100';
+  TEXTOS_SHA_PT = '49bd8ab4b686ac4ddf25b1a1bc556e64c84e98d5';
   NOTICIA = 'MiraculousRiseOfTheSphinx_Data\StreamingAssets\aa\StandaloneWindows64\heavyassets_assets_tex_item_phonenews_00_00.tga.bundle';
   NOTICIA_SHA = '4dd6e65f59935db9dfa9819569c0e0b7a66a97d5';
   NOTICIA_SHA_PT = 'c40c569c9668f51d665f9a0230d549e82ec79ba1';

@@ -1,0 +1,10 @@
+backup/
+saida/
+analise/
+venv/
+teste/
+texto/
+fontes/
+instalador/arquivos/
+instalador/saida/
+__pycache__/
