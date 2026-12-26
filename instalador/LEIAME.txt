@@ -1,0 +1,53 @@
+﻿MIRACULOUS: RISE OF THE SPHINX - TRADUÇÃO PT-BR v1.0
+====================================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/Miraculous-PTBR
+
+Jogo original: Miraculous: Rise of the Sphinx, da Magic Pockets /
+GameMill Entertainment (versão Steam).
+
+O QUE É INSTALADO
+Textos em português: menus, opções, falas, legendas das cenas, missões,
+conversas com os amigos, tutoriais, quiz do Gamer, biografias,
+figurinhas, loja do Mestre Fu e mensagens de fim de jogo.
+Imagens traduzidas: a manchete do celular ("LADYBUG SALVA PARIS DE
+NOVO!"), a placa da abertura ("OPERAÇÃO PARIS LIMPA!"), os quadros das
+fases ("SR. POMBO", "LOBIPAI", "AMEAÇA
+SUBTERRÂNEA", "A ASCENSÃO DO SPHINX"), o cartaz do Sr. Pombo e as telas
+"FALHA NO SISTEMA" e "FIM DE JOGO" da luta contra o Gamer, nas fontes
+e cores originais, com os nomes usados no Brasil.
+A tradução foi feita a partir do francês, o idioma original da série,
+com o inglês só como apoio.
+
+O português entra no lugar do inglês (o jogo usa o idioma escolhido na
+Steam; deixe em inglês). As vozes não mudam e continuam em inglês ou francês, como
+você escolher nas opções.
+
+Continuam no original: o aviso legal e os logotipos da abertura,
+o logotipo do jogo, as placas, os cartazes e as lojas do cenário de Paris
+(que já são em francês), o nome DÉCIREBELLE no quadro da fase
+e o que a Steam mostra fora
+do jogo.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "MiraculousRiseOfTheSphinx.exe" (ou clique em Procurar e selecione
+   o executável na pasta do jogo) e clique em Avançar.
+3. Abra o jogo pela Steam. Se os textos estiverem em outro idioma,
+   clique com o botão direito no jogo na Steam > Propriedades > Idioma
+   e escolha inglês.
+
+O instalador confere se os arquivos do jogo são da versão esperada
+antes de mexer em qualquer coisa. Os seus jogos salvos não são tocados.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Miraculous - Tradução PT-BR".
+Os arquivos do jogo voltam a ser os originais.
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, basta executar o instalador de novo.
+Se ele disser que um arquivo não é da versão esperada, o jogo recebeu
+uma atualização e a tradução precisa ser ajustada.
